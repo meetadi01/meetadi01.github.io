@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090909" />
+    <meta name="description" content="A personal page for Your Name." />
+    <title>Aditya's Personal Website</title>
+    <link rel="icon" type="image/jpeg" href="favicon.jpg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <nav aria-label="Main navigation">
+        <a href="#top" aria-current="page">Home</a>
+        <a href="interests.html">Interests</a>
+        <a href="#story" data-action="about-scramble" aria-label="About">About</a>
+      </nav>
+      <p class="reading-progress" aria-live="polite">R<span id="progress">0/10</span></p>
+    </header>
+
+    <main id="top">
+      <section class="story" id="story" aria-label="A little about me">
+        <img class="story-portrait" src="Me.jpg" alt="" aria-hidden="true" />
+        <p class="intro-copy">
+          <span class="visible-copy">ㅤㅤㅤYo! I’m </span><button class="word-pill is-visible" data-reveal-target="aditya" type="button" aria-pressed="false">ADITYA</button>
+          <span class="soft-copy" data-reveal="aditya">. I’m a </span><button class="word-pill" data-reveal="aditya" data-reveal-target="student" type="button" aria-pressed="false">STUDENT</button>
+          <span class="soft-copy" data-reveal="student">, but I’ve never really been good at staying inside one box. I like exploring pretty much anything that makes me think — from </span><button class="word-pill" data-reveal="student" data-reveal-target="stem" type="button" aria-pressed="false">STEM</button>
+          <span class="soft-copy" data-reveal="stem"> and Philosophy to Human Behaviour, stories, biographical novels, and those little aphoristic ideas that make you stop and think. But what defines me in </span>
+          <span class="visible-copy">ㅤㅤㅤmy different realm is </span><button class="word-pill is-visible" data-reveal-target="tech" type="button" aria-pressed="false">TECH</button>
+          <span class="soft-copy" data-reveal="tech">. I like programming, building </span><span class="soft-copy" data-reveal="tech">software</span>
+          <span class="soft-copy" data-reveal="tech">, solving problems, and experimenting with whatever catches my curiosity. I’m a </span><button class="word-pill" data-reveal="tech" data-reveal-target="builder" type="button" aria-pressed="false">BUILDER</button>
+          <span class="soft-copy" data-reveal="builder"> more than anything else. Most of my projects start as small ideas or problems I notice, and turn into little pieces of </span><button class="word-pill" data-reveal="builder" data-reveal-target="software-github" type="button" aria-pressed="false">SOFTWARE</button>
+          <span class="soft-copy" data-reveal="software-github"> just because I want to see if I can make them work. Some of them live on my <a class="contact-link" href="https://github.com/programmer-no19" target="_blank" rel="noopener noreferrer">GitHub</a>.</span>
+          <span class="soft-copy" data-reveal="probably"> When I’m away from the screen and pages, you’ll </span><button class="word-pill" data-reveal="software-github" data-reveal-target="probably" type="button" aria-pressed="false">PROBABLY</button>
+          <span class="soft-copy" data-reveal="probably"> find me with my peers, talking about Formula 1, Video Games, or something completely unrelated to either. </span>
+          <span class="visible-copy" data-reveal="figuring">I’m still </span><button class="word-pill is-visible" data-reveal-target="figuring" type="button" aria-pressed="false">FIGURING</button>
+          <span class="soft-copy" data-reveal="figuring"> out exactly where all of this leads, but the </span><button class="word-pill" data-reveal="figuring" data-reveal-target="mission" type="button" aria-pressed="false">MISSION</button>
+          <span class="soft-copy" data-reveal="mission"> is pretty clear: scale my ideas with the coming waves and eventually turn them into a billion-dollar powerhouse. </span>
+          <span class="visible-copy" data-reveal="x">ㅤㅤㅤㅤYou can find me on </span><button class="word-pill is-visible" data-reveal-target="x" type="button" aria-pressed="false">𝕏</button><span class="soft-copy" data-reveal="x"> my username is <em>@Aditya71865214</em>. ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤI’m also on <a class="contact-link" href="https://www.linkedin.com/in/aditya-67a899397/" target="_blank" rel="noopener noreferrer">LinkedIn</a> and <a class="contact-link" href="https://github.com/programmer-no19" target="_blank" rel="noopener noreferrer">GitHub</a>. or email me at <em>adi.017082@gmail.com</em></span>
+        </p>
+      </section>
+
+    </main>
+  </body>
+</html>
