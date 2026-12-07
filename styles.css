@@ -190,7 +190,7 @@ button { font: inherit; }
   transform: translate(-50%, -50%);
   object-fit: cover;
   object-position: 36% 46%;
-  filter: blur(6px) grayscale(1) brightness(0.72);
+  filter: blur(4px) grayscale(1) brightness(0.72);
   opacity: 0.27;
   -webkit-mask-image: radial-gradient(ellipse at 40% 48%, #000 24%, rgba(0, 0, 0, 0.75) 55%, transparent 88%);
   mask-image: radial-gradient(ellipse at 40% 48%, #000 24%, rgba(0, 0, 0, 0.75) 55%, transparent 88%);
